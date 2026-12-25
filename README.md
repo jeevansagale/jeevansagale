@@ -1,65 +1,129 @@
-<p align="center">
-  <img src="./assets/profile-header.svg" alt="Jeevan Sagale — C++, game development and graphics" width="100%" />
-</p>
+<div align="center">
 
-I'm a computer engineering undergraduate interested in how software works under the hood. Most of my hands-on work is in **C++**, especially small games, graphics experiments, and gameplay systems. I also build Android applications with **Kotlin** and **Jetpack Compose**.
+# Hey, I'm Jeevan 👋
 
-I learn by building, testing ideas, and figuring out why something behaves the way it does.
+**Computer Engineering student · C++ developer · Game development enthusiast**
 
-<p>
-  <a href="https://linkedin.com/in/jeevan-sagale-3252063a5">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:jeevansagale9@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/Primo2111/">LeetCode</a>
-  &nbsp;·&nbsp;
-  <a href="https://codeforces.com/profile/Jeevan_21_11">Codeforces</a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1100&color=527967&center=true&vCenter=true&width=520&lines=Mostly+writing+C%2B%2B.;Making+games+with+Raylib.;Exploring+graphics+and+OpenGL.;Trying+to+understand+how+things+work." alt="Typing SVG" />
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-273C35?style=flat-square&logo=github&logoColor=white)](https://github.com/jeevansagale)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-527967?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jeevan-sagale-3252063a5)
+[![LeetCode](https://img.shields.io/badge/LeetCode-C77B58?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Primo2111/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-527967?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Jeevan_21_11)
 
-## Selected work
+![Profile Views](https://komarev.com/ghpvc/?username=jeevansagale&style=flat-square&color=527967&label=visitors)
 
-### C++ · Games · Graphics
-
-**[Tactical Shooter Simulator](https://github.com/jeevansagale/Tactical_Shooter_Simulator)**  
-A first-person shooter prototype exploring player movement, camera control, shooting mechanics, and the structure of a small real-time game. Built with Raylib in collaboration with [Vedant Hire](https://github.com/HireVedant).
-
-**[Dodge The Block](https://github.com/jeevansagale/Dodge_The_Block)**  
-A 2D arcade survival game with obstacle dodging, coin collection, an upgrade store, multiple difficulty levels, and power-ups.
-
-**[ZOMSHOOT](https://github.com/jeevansagale/ZOMSHOOT)**  
-A top-down zombie-survival shooter with player movement, aiming, enemy collisions, health, and score tracking.
-
-**[Learning Graphics Programming](https://github.com/jeevansagale/Learn_Graphics_Programming)**  
-A collection of C++ and Raylib experiments covering vectors, motion, basic physics, collision detection, 3D positioning, and sprite animation.
-
-### Android · Kotlin
-
-**[Doom-Scroll-Kill](https://github.com/jeevansagale/Doom-Scroll-Kill)**  
-An Android digital-wellbeing app built with Kotlin and Jetpack Compose. It uses per-app usage limits, configurable reminders, and a local recall library to help make time spent on distracting apps more intentional.
-
-**[Import Contacts](https://github.com/jeevansagale/Import_Contacts)**  
-An Android utility that imports contacts from JSON files or pasted data, validates records, checks for existing numbers, and adds accepted contacts to the device.
-
-<sub>More experiments: [Vector Assault](https://github.com/jeevansagale/Vector-Assault) · [Quiz Application](https://github.com/jeevansagale/Quiz)</sub>
+</div>
 
 ---
 
-## What I'm working with
+I'm a Computer Engineering undergraduate at Pimpri Chinchwad College of Engineering (PCCOE).
 
-| Area | Tools and topics |
-| --- | --- |
-| Languages | C, C++, Kotlin |
-| Game development | Raylib, gameplay logic, collision, input, 2D / 3D fundamentals |
-| Graphics | Vectors, trigonometry, motion, rendering fundamentals |
-| Android | Jetpack Compose, Android APIs |
-| Other tools | Git, Linux, Visual Studio, PostgreSQL |
+Most of my work revolves around C and C++. I started with programming fundamentals and gradually got interested in making games, experimenting with graphics, and understanding what happens behind the scenes.
 
-## Currently exploring
+I enjoy working on projects where I can actually see the results of what I'm building. Lately, that's mostly been game development with Raylib and exploring graphics programming.
 
-- **CUDA and GPU programming** — learning parallel-computing fundamentals.
-- **Systems programming** — memory, performance, and lower-level concepts.
-- **Cybersecurity** — building a stronger foundation in practical security concepts.
-- **Problem solving** — continuing with data structures and algorithms.
+I also build Android applications with Kotlin.
 
+When I'm not working on a project, I'm probably solving a programming problem or going down some random technical rabbit hole.
+
+## What I'm into
+
+- **C/C++** — My primary languages.
+- **Game development** — Gameplay mechanics, collision detection, game loops, and Raylib.
+- **Graphics programming** — OpenGL, rendering, transformations, and 3D mathematics.
+- **Systems programming** — Memory, performance, and low-level concepts.
+- **GPU programming** — Currently exploring CUDA and parallel computing.
+- **Android** — Building applications using Kotlin and Jetpack Compose.
+- **Problem solving** — DSA, LeetCode, and Codeforces.
+
+## Some things I've built
+
+A few projects I've spent time working on.
+
+### Games & Graphics
+
+| Project | Description |
+|:---|:---|
+| [ZOMSHOOT](https://github.com/jeevansagale/ZOMSHOOT) | A 2D zombie shooter built with C++ and Raylib. |
+| [Dodge The Block](https://github.com/jeevansagale/Dodge_The_Block) | An arcade survival game with obstacles, coins, upgrades, and multiple difficulty levels. |
+| [Tactical Shooter Simulator](https://github.com/jeevansagale/Tactical_Shooter_Simulator) | A 3D first-person shooter prototype. A collaborative project. |
+| [Vector Assault](https://github.com/jeevansagale/Vector-Assault) | A top-down shooter built around mouse-directed projectiles and enemy movement. |
+| [Quiz](https://github.com/jeevansagale/Quiz) | A graphical multiple-choice quiz application with timed scoring and PostgreSQL storage. |
+| [Learning Graphics Programming](https://github.com/jeevansagale/Learn_Graphics_Programming) | Small experiments with physics, trigonometry, 3D positioning, and sprite animation. |
+
+### Android
+
+| Project | Description |
+|:---|:---|
+| [Doom-Scroll-Kill](https://github.com/jeevansagale/Doom-Scroll-Kill) | An Android digital-wellbeing app designed to interrupt excessive scrolling. |
+| [Import Contacts](https://github.com/jeevansagale/Import_Contacts) | An Android utility for importing contacts from JSON or pasted data. |
+
+## A little bit of what I use
+
+**Languages**
+
+![C](https://img.shields.io/badge/C-527967?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-527967?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-527967?style=flat-square&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-527967?style=flat-square&logo=kotlin&logoColor=white)
+
+**Libraries & frameworks**
+
+![Raylib](https://img.shields.io/badge/Raylib-C77B58?style=flat-square)
+![OpenGL](https://img.shields.io/badge/OpenGL-C77B58?style=flat-square&logo=opengl&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-C77B58?style=flat-square&logo=jetpackcompose&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-527967?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-527967?style=flat-square&logo=linux&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-527967?style=flat-square&logo=visualstudio&logoColor=white)
+
+CUDA is something I'm currently learning, rather than a technology I claim proficiency in.
+
+## GitHub activity
+
+<div align="center">
+
+<img
+  height="165"
+  src="https://github-stats-extended.vercel.app/api?username=jeevansagale&show_icons=true&hide_border=true&bg_color=F3EFE5&title_color=426B59&text_color=273C35&icon_color=C77B58"
+  alt="Jeevan's GitHub statistics"
+/>
+<img
+  height="165"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=jeevansagale&layout=compact&hide_border=true&bg_color=F3EFE5&title_color=426B59&text_color=273C35"
+  alt="Most used languages"
+/>
+
+</div>
+
+## Contributions
+
+<div align="center">
+
+<img
+  src="https://raw.githubusercontent.com/jeevansagale/jeevansagale/output/github-contribution-grid-snake.svg"
+  alt="GitHub contribution snake animation"
+  width="100%"
+/>
+
+</div>
+
+## Elsewhere
+
+- [LeetCode](https://leetcode.com/u/Primo2111/)
+- [Codeforces](https://codeforces.com/profile/Jeevan_21_11)
+- [LinkedIn](https://linkedin.com/in/jeevan-sagale-3252063a5)
+- [Email](mailto:jeevansagale9@gmail.com)
+
+---
+
+<div align="center">
+
+Thanks for dropping by :)
+
+*Still learning, still building.*
+
+</div>
