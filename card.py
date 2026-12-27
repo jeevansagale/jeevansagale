@@ -65,7 +65,7 @@ def profile_card(u):
          f'<image href="{u["avatar"]}" x="32" y="42" width="136" height="136" clip-path="url(#a)"/>',
          text(196, 56, name, 28, INK, 700), text(196, 80, "@" + u["login"], 15, GREEN)]
     facts = [("Location", u["location"] or "-"), ("Organization", u["company"] or "-"),
-             ("Joined", joined.strftime("%b %Y")), ("Main language", MAIN_LANGUAGE or top_language(repos["nodes"])),
+             ("Joined", joined.strftime("%b %Y")), ("Main language", MAIN_LANGUAGE),
              ("Public repos", repos["totalCount"]), ("Email", EMAIL), ("Status", STATUS)]
     for i, (label, value) in enumerate(facts):
         y = 112 + i * 22
