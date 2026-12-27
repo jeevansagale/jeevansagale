@@ -6,6 +6,7 @@ from html import escape
 USER = "jeevansagale"
 EMAIL = "jeevansagale9@gmail.com"   # edit these two by hand
 STATUS = "Open to work"
+MAIN_LANGUAGE = "C++"               # "" = detect from your repos
 W = 640
 BG, INK, GREEN, CLAY, LINE = "#F3EFE5", "#273C35", "#426B59", "#C77B58", "#DDD5C3"
 SHADES = [LINE, "#B5C9B4", "#86A98C", "#527967", "#273C35"]
@@ -64,7 +65,7 @@ def profile_card(u):
          f'<image href="{u["avatar"]}" x="32" y="42" width="136" height="136" clip-path="url(#a)"/>',
          text(196, 56, name, 28, INK, 700), text(196, 80, "@" + u["login"], 15, GREEN)]
     facts = [("Location", u["location"] or "-"), ("Organization", u["company"] or "-"),
-             ("Joined", joined.strftime("%b %Y")), ("Main language", top_language(repos["nodes"])),
+             ("Joined", joined.strftime("%b %Y")), ("Main language", MAIN_LANGUAGE or top_language(repos["nodes"])),
              ("Public repos", repos["totalCount"]), ("Email", EMAIL), ("Status", STATUS)]
     for i, (label, value) in enumerate(facts):
         y = 112 + i * 22
